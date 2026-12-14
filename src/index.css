@@ -106,7 +106,7 @@ nav{
 }
 
 .empty-cart{
-  padding: 130px;
+  min-height: 50vh;
 }
 
 /* homepage */
@@ -243,10 +243,11 @@ nav{
 .buttons button{
   border:1px solid var(--border);
   color:var(--text-main);
-  padding:8px 15px;
+  padding:12px 20px;
   border-radius: 30px;
   transition: all 0.4s ease;
 }
+
 /* cart */
 .my-cart-contents{
   border-bottom: 1px solid var(--border);
@@ -302,15 +303,15 @@ footer{
   }
 
   .hero-image{
-    width: 200px;
-    height: 200px;
+    width: 250px;
+    height: 250px;
     margin: 0 20px;
     background-color: none;
     border-radius: 20px;
   }
 
   .hero-image img{
-    width:300px;
+    width:350px;
   }
 
   .dishes-container{
@@ -349,11 +350,12 @@ footer{
 
   .footer-grid{
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 
 @media (max-width:600px) {
+
 
   section h2, .view-menu-btn{
     text-align: center;
@@ -365,6 +367,10 @@ footer{
 
   .card-custom{
     width: 100%;
+  }
+
+  .footer-grid{
+    grid-template-columns: 1fr;
   }
  
 }

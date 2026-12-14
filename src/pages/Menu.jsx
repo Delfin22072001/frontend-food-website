@@ -18,8 +18,8 @@ export default function Menu({ menu }) {
   return (
     <>
       <section className="container">
-        <h2 className="text-center">Our Menu</h2>
-        <div className="buttons d-flex justify-content-center my-5">
+        <h2 className="text-center">Explore Our Menu</h2>
+        <div className="buttons d-flex justify-content-center my-5 gap-1">
           {
             buttons.map((btn) => (
               <button key={btn.id}
