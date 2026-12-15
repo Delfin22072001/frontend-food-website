@@ -25,7 +25,7 @@ export default function Menu({ menu }) {
               <button key={btn.id}
                 onClick={() => {setActiveId(btn.id), setCategory(btn.itemcategory)}}
                 style={{
-                  backgroundColor: activeId === btn.id ? "#d62828" : "#151517",
+                  backgroundColor: activeId === btn.id ? "#d62828" : "#00000000",
                 }}>
                 {btn.label}
               </button>

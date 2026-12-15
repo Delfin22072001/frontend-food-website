@@ -1,32 +1,46 @@
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap');
 
 :root {
-  /* Backgrounds */
   --bg-main: #0b0b0c;
-  /* page background */
   --bg-card: #151517;
-  /* cards, sections */
   --bg-elevated: #1e1e21;
-  /* modals, dropdowns, hover */
 
-  /* Reds */
   --primary: #d62828;
-  /* buttons, links, highlights */
   --primary-hover: #b51f1f;
   --primary-active: #e41c1c;
   --primary-dark: #7a1212;
-  /* gradients, borders */
 
-  /* Text */
   --text-main: #f5f5f5;
   --text-muted: #a8a8ad;
 
-  /* Lines */
   --border: #2a2a2e;
 
-  /* Fonts */
   --font-heading: 'Playfair Display', serif;
   --font-body: 'Poppins', sans-serif;
+}
+
+.Light-theme {
+  --bg-main: #0a0f2c;
+  --bg-card: #131a42;
+  --bg-elevated: #1b2358;
+
+  --primary: #e03a3a;
+  --primary-hover: #c42f2f;
+  --primary-active: #f24b4b;
+  --primary-dark: #7a1a2a; 
+
+  --text-main: #f3f4ff;
+  --text-muted: #a9b0d6;
+
+  --border: #28306b;
+}
+
+.Dark-theme,
+.Light-theme {
+  background: var(--bg-main);
+  color: var(--text-main);
+  min-height: 100vh;
+  transition: background 0.3s ease, color 0.3s ease;
 }
 
 body {
@@ -78,8 +92,8 @@ header{
   position: sticky;
   top:0;
   z-index:999;
-  background-color: var(--bg-main);
   border-bottom: 1px solid var(--border);
+  background-color: var(--bg-main);
 }
 
 nav{
@@ -107,6 +121,14 @@ nav{
 
 .empty-cart{
   min-height: 50vh;
+}
+
+.theme-btn{
+  border:none;
+  border-radius: 30px;
+  background-color: var(--primary-dark);
+  color:var(--text-main);
+  padding: 5px 10px;
 }
 
 /* homepage */
